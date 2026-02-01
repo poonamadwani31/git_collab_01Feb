@@ -1,0 +1,6 @@
+# this is practice file
+# todoy's agenda
+#fork
+#clone
+#collabration with PR 
+#sharing project 
